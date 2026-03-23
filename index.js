@@ -16,7 +16,7 @@ const PORT = process.env.PORT
 
 //test Api(optional)
 app.get("/test",(req,res)=>{
-    res.send("hello world")
+    res.send("hello world from server")
 })
 
 app.use('/auth',userRoutes)
